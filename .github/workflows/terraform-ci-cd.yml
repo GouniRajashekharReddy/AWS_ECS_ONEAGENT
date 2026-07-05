@@ -91,3 +91,5 @@ jobs:
           ONEAGENT_TASK_DEFINITION_ARN=$(terraform output -raw oneagent_task_definition_arn)
           export ONEAGENT_TASK_DEFINITION_ARN
           python3 .github/scripts/manage_oneagent.py --install
+
+          
