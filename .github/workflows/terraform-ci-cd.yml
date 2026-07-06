@@ -71,6 +71,7 @@ jobs:
           TF_VAR_dynatrace_url: ${{ secrets.DYNATRACE_URL }}
           TF_VAR_dynatrace_paas_token: ${{ secrets.DYNATRACE_PAAS_TOKEN }}
           TF_VAR_oneagent_installer_script_url: ${{ secrets.ONEAGENT_INSTALLER_SCRIPT_URL }}
+          AWS_DEFAULT_REGION: ${{ secrets.AWS_REGION }}
         run: |
           terraform init
           terraform apply -auto-approve -no-color -lock=false
